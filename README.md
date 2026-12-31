@@ -21,7 +21,11 @@ Yosys and nextpnr to the bitstream, and the software. **No step is a black box.*
 ```
 <p align="center">
   <img src="images/Computer.all.png" width="600" alt="The 1-, 2- and 5-stage datapaths">
-  <br><em>Figure 2. The three pipeline shells around the same execution unit.</em>
+  <br><em>Figure 1 : The Computer </em>
+</p>
+<p align="center">
+  <img src="images/From.Gates.to.Processors.and.Computer.png" width="600" alt="The 1-, 2- and 5-stage datapaths">
+  <br><em>Figure 2. The Book.</em>
 </p>
 ---
 
