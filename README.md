@@ -25,7 +25,7 @@ Yosys and nextpnr to the bitstream, and the software. **No step is a black box.*
 </p>
 <p align="center">
   <img src="images/From.Gates.to.Processors.and.Computer.png" width="600" alt="The 1-, 2- and 5-stage datapaths">
-  <br><em>Figure 2. The Book.</em>
+  <br><em>Figure 2. The Book on Amazon.com</em>
 </p>
 ---
 
