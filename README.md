@@ -19,7 +19,10 @@ Yosys and nextpnr to the bitstream, and the software. **No step is a black box.*
   Tools          sbt + Chisel · chiseltest · GTKWave · Yosys · nextpnr-ecp5 · ecppack
   FPGA           Lattice ECP5 LFE5U-25F on the iCESugar-Pro · 32 MB SDRAM · PMOD headers
 ```
-
+<p align="center">
+  <img src="images/Computer.all.png" width="600" alt="The 1-, 2- and 5-stage datapaths">
+  <br><em>Figure 2. The three pipeline shells around the same execution unit.</em>
+</p>
 ---
 
 ## Contents of the book
